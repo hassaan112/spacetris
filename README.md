@@ -2,6 +2,8 @@
 
 A space-themed Tetris game written in C++ for the Windows console. Built as a group project.
 
+<img width="1120" height="1024" alt="Spacetris" src="https://github.com/user-attachments/assets/1b2a3dea-1ae0-4f94-afa5-a2ac79acf8c4" />
+
 ## About
 
 Spacetris takes the classic falling-blocks formula and gives it a space makeover. It runs entirely in a Windows console window, using a small set of helper files for drawing, colors, and keyboard input.
